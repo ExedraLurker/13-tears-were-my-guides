@@ -79,11 +79,11 @@
         }
         @media (min-width: 600px) and (hover: hover) and (pointer: fine) {
             body {
-                justify-content: flex-start;
+                justify-content: center;
             }
             .page-layout {
                 display: block;
-                width: calc(100% - 180px);
+                width: 100%;
                 max-width: 900px;
             }
             .header-panel {
@@ -99,7 +99,7 @@
             .side-mascot {
                 position: fixed;
                 top: 50%;
-                right: clamp(24px, 4vw, 64px);
+                right: 0;
                 width: clamp(120px, 14vw, 180px);
                 max-height: 60vh;
                 transform: translateY(-50%);
@@ -407,7 +407,7 @@
             flex-direction: row;
             flex-wrap: wrap;
             align-items: center;
-            justify-content: flex-start;
+            justify-content: center;
             padding: 10px 12px;
             gap: 12px;
         }
