@@ -1,3 +1,7 @@
+        html,
+        body {
+            overscroll-behavior-x: none;
+        }
  body {
             background-color: #0d0f14;
             color: #ffffff;
@@ -6,6 +10,22 @@
             padding: 20px;
             display: flex;
             justify-content: center;
+            touch-action: pan-y;
+        }
+        .page-background-viewer {
+            position: fixed;
+            inset: 0;
+            z-index: -1;
+            overflow: hidden;
+            touch-action: pan-y;
+            pointer-events: none;
+        }
+        .page-background-image {
+            width: 100%;
+            height: 100%;
+            background-size: cover;
+            background-position: 50% 50%;
+            background-repeat: no-repeat;
         }
  .page-layout {
      display: grid;
@@ -32,13 +52,53 @@
      justify-self: center;
      filter: drop-shadow(0 4px 10px rgba(168, 85, 247, 0.3));
      pointer-events: none;
+     transform-origin: top center;
+     animation: gentleSway 4s ease-in-out infinite;
  }
+        .left-mascot {
+     transform-origin: center;
+        }
         .main-panel {
             background-color: #141722;
             border: 2px solid #ff66a3;
             border-radius: 16px;
             padding: 25px;
             box-shadow: 0 4px 15px rgba(255, 102, 163, 0.1);
+        }
+        .background-picker {
+            text-align: center;
+        }
+        .background-picker h2 {
+            color: #ff66a3;
+            margin: 0 0 8px;
+        }
+        .background-picker p {
+            color: #c6c6d2;
+        }
+        .background-picker-controls {
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            flex-wrap: wrap;
+            gap: 12px;
+        }
+        .background-upload-label {
+            display: inline-block;
+            padding: 10px 16px;
+            border: 1px solid #3f475f;
+            border-radius: 20px;
+            background: #1a1e29;
+            color: #fff;
+            cursor: pointer;
+            font-weight: 600;
+        }
+        .background-picker input[type="file"] {
+            max-width: 100%;
+            color: #c6c6d2;
+        }
+        .background-picker-status {
+            min-height: 1.4em;
+            margin-bottom: 0;
         }
         .header-panel {
             text-align: center;
@@ -63,21 +123,32 @@
                 padding-right: 25px;
             }
             .header-panel h1 {
-                font-size: 1.35rem;                 width: calc(100% - 72px);                 margin-left: auto;                 margin-right: auto;
+                font-size: 1.35rem;
+                width: calc(100% - 72px);
+                margin-left: auto;
+                margin-right: auto;
             }
             .header-panel .yt-btn {
                 padding: 8px 10px;
                 font-size: 0.75rem;
             }
-            .side-mascot {
+            .side-mascot,
+            .left-mascot {
                 position: absolute;
                 top: 10px;
-                right: 8px;
                 width: 52px;
                 max-height: 72px;
             }
+            .side-mascot {
+                right: 2px;
+            }
+            .left-mascot {
+                left: 8px;
+                right: auto;
+                animation-name: gentleSwayLeft;
+            }
         }
-        @media (min-width: 600px) and (hover: hover) and (pointer: fine) {
+        @media (min-width: 701px) {
             body {
                 justify-content: center;
             }
@@ -96,14 +167,23 @@
                 padding: 8px 18px;
                 font-size: 0.85rem;
             }
-            .side-mascot {
+            .side-mascot,
+            .left-mascot {
                 position: fixed;
                 top: 50%;
-                right: 0;
                 width: clamp(120px, 14vw, 180px);
                 max-height: 60vh;
                 transform: translateY(-50%);
+                animation-name: gentleSwayCentered;
                 z-index: 1;
+            }
+            .side-mascot {
+                right: -15px;
+            }
+            .left-mascot {
+                left: -15px;
+                right: auto;
+                animation-name: gentleSwayLeftCentered;
             }
         }
         .navigation-tabs {
@@ -276,6 +356,18 @@
             0%, 100% { transform: rotate(0deg); }
             50% { transform: rotate(2deg); }
         }
+        @keyframes gentleSwayCentered {
+            0%, 100% { transform: translateY(-50%) rotate(0deg); }
+            50% { transform: translateY(-50%) rotate(2deg); }
+        }
+        @keyframes gentleSwayLeft {
+            0%, 100% { transform: rotate(90deg); }
+            50% { transform: rotate(92deg); }
+        }
+        @keyframes gentleSwayLeftCentered {
+            0%, 100% { transform: translateY(-50%) rotate(90deg); }
+            50% { transform: translateY(-50%) rotate(92deg); }
+        }
              /* Professional Tier List Layout */
         .tier-list-wrapper {
             display: flex;
@@ -407,7 +499,7 @@
             flex-direction: row;
             flex-wrap: wrap;
             align-items: center;
-            justify-content: center;
+            justify-content: flex-start;
             padding: 10px 12px;
             gap: 12px;
         }

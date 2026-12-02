@@ -259,7 +259,7 @@
           function parseSection(md) {
             return md
                 .replace(/^### (.*$)/gim, '<h3 class="section-title">$1</h3>')
-                .replace(/^- `(.*?)` \| \*\*(.*?)\*\* \| (.*$)/gim, '<div class="mini-card"><img src="$1" alt="Card Icon"><div><div class="mini-card-title">$2</div><p class="mini-card-desc">$3</p></div></div>')
+                .replace(/^- `(.*?)` \| \*\*(.*?)\*\* \| (.*$)/gim, '<div class="mini-card"><img src="$1" alt="Card Icon" loading="lazy"><div><div class="mini-card-title">$2</div><p class="mini-card-desc">$3</p></div></div>')
                 .replace(/\*\*(.*?)\*\*/g, '<strong>$1</strong>')
                 .replace(/\|\|(.*?)\|\|/g, '<span class="spoiler" onclick="this.classList.toggle(\'revealed\')">$1</span>')
                 .replace(/^\* (.*$)/gim, '<ul><li>$1</li></ul>')
@@ -302,7 +302,7 @@
 
                     document.getElementById('leftPanel').innerHTML = `
                         <div class="panel mobile-profile-card">
-                            ${meta.art ? `<img src="${meta.art}" class="character-art" alt="${meta.name}">` : ''}
+                            ${meta.art ? `<img src="${meta.art}" class="character-art" alt="${meta.name}" loading="lazy">` : ''}
                             <h1>🎀 ${meta.name || ''}</h1>
                             <div class="badge-wrapper"><div class="tier-badge">${meta.tier || ''}</div></div>
                             ${parseSection(profileMd)}

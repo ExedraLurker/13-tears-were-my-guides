@@ -4,10 +4,13 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Exedra Guide</title>
-      <link rel="stylesheet" href="style.css?v=5">
+      <link rel="stylesheet" href="style.css?v=13">
 </head>
 <body>
 
+    <div class="page-background-viewer" aria-hidden="true">
+        <div class="page-background-image" id="pageBgImage"></div>
+    </div>
 
     <div class="page-layout">
     <div class="container">
@@ -20,7 +23,6 @@
             <p class="subtitle">Welcome to the 13 Propaganda!</p>
         </header>
 
-
         <!-- Navigation Tabs -->
         <nav class="navigation-tabs">
             <button class="tab-btn active" onclick="switchTab(this, 'girls')">🌸 Magical Girls</button>
@@ -29,10 +31,8 @@
             <button class="tab-btn" onclick="switchTab(this, 'terminology')">📋 Terminology</button>
         </nav>
 
-
         <!-- Filters Box -->
         <section class="main-panel filter-panel" id="filterPanel">
-
 
             <!-- Step 1 -->
             <div class="filter-group">
@@ -46,7 +46,6 @@
                     <button class="filter-btn role-btn" onclick="selectRole(this, 'Defender')">🛡️ Defender</button>
                 </div>
             </div>
-
 
               <!-- Step 2 -->
             <div class="filter-group">
@@ -64,7 +63,6 @@
                     
    
 
-
         <!-- Dynamic Output Panel -->
         <main class="main-panel display-panel" id="displayPanel">
             <div class="placeholder-text">
@@ -73,20 +71,28 @@
             </div>
                
 
-
              </main>
 
-
         <!-- Hanging Mascot glued to the bottom of the results box -->
-        <img src="trinatsat/fall.png" alt="Hanging Mascot" class="hanging-mascot">
+        <img src="trinatsat/fall.png" alt="Hanging Mascot" class="hanging-mascot" loading="lazy">
 
+        <section class="main-panel background-picker" aria-labelledby="backgroundPickerTitle">
+            <h2 id="backgroundPickerTitle">Choose Your Background</h2>
+            <p>Upload an image to use as your background. It is saved only in this browser. On mobile, swipe left or right to pan.</p>
+            <div class="background-picker-controls">
+                <label class="background-upload-label" for="customBackgroundInput">Choose an image</label>
+                <input id="customBackgroundInput" type="file" accept="image/*">
+                <button class="tab-btn" id="useRandomBackground" type="button">Use a random background</button>
+            </div>
+            <p class="background-picker-status" id="backgroundPickerStatus" role="status" aria-live="polite"></p>
+        </section>
 
     </div>
-        <img src="trinatsat/right.png" alt="" class="side-mascot" aria-hidden="true">
+        <img src="trinatsat/right.png" alt="" class="side-mascot" aria-hidden="true" width="404" height="486" loading="lazy">
+        <img src="trinatsat/left.png?v=2" alt="" class="side-mascot left-mascot" aria-hidden="true" width="444" height="567" loading="lazy">
     </div>
 
-
-    <script src="script.js"></script>
+    <script src="script.js?v=4"></script>
         <script>
         if ('serviceWorker' in navigator) {
             navigator.serviceWorker.register('sw.js');
