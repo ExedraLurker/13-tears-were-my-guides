@@ -24,6 +24,23 @@
         .header-panel {
             text-align: center;
         }
+        .header-content {
+            display: grid;
+            grid-template-columns: minmax(0, 1fr) 120px;
+            align-items: center;
+            gap: 16px;
+        }
+        .header-copy {
+            min-width: 0;
+        }
+        .header-mascot {
+            display: block;
+            width: 120px;
+            max-height: 150px;
+            object-fit: contain;
+            justify-self: end;
+            filter: drop-shadow(0 4px 10px rgba(168, 85, 247, 0.3));
+        }
         .header-panel h1 {
             color: #ff66a3;
             margin: 0 0 8px 0;
@@ -34,6 +51,23 @@
             color: #8a92b2;
             margin: 0;
             font-size: 0.95rem;
+        }
+        @media (max-width: 600px) {
+            .header-content {
+                grid-template-columns: minmax(0, 1fr) 82px;
+                gap: 8px;
+            }
+            .header-mascot {
+                width: 82px;
+                max-height: 112px;
+            }
+            .header-panel h1 {
+                font-size: 1.35rem;
+            }
+            .header-copy .yt-btn {
+                padding: 8px 10px;
+                font-size: 0.75rem;
+            }
         }
         .navigation-tabs {
             display: flex;
