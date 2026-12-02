@@ -60,10 +60,10 @@
                 position: relative;
             }
             .header-panel {
-                padding-right: 72px;
+                padding-right: 25px;
             }
             .header-panel h1 {
-                font-size: 1.35rem;
+                font-size: 1.35rem;                 width: calc(100% - 72px);                 margin-left: auto;                 margin-right: auto;
             }
             .header-panel .yt-btn {
                 padding: 8px 10px;
