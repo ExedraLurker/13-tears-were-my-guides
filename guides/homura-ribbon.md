@@ -1,19 +1,19 @@
 ---
 name: Ribbon Homura
 tier: 🥲 TIER: B | VOID ATTACKER
-art: kioku_art/homura-kioku-1.png
-bg: girls_art/homura-anime.png.png
+art: kioku_art/homura-kioku-1.webp
+bg: girls_art/homura-anime.webp
 ---
 
 ### 📋 Overview
-Proximity (3 Target) Void Attacker<BR>Extra Actions. Sigils. Brick 🧱🧱🧱 <br>150 MP ULT 
-<div class="meme-box"><img src="memes/brick1.gif" alt="Brick Meme" loading="lazy"></div>
+Proximity (3 Target) Void Attacker<BR>Extra Actions. Sigils. Brick 🧱🧱🧱 <br>150 MP ULT
+<div class="meme-box"><img src="memes/brick1.webp" alt="Brick Meme" loading="lazy"></div>
 ### 📋 Support Kioku 
-- `support_kioku/Sumire-Kioku-Support.png` | **💚 1.Floral Ironspike** | Provides 5 MP on CRIT Hit by Homu and CRIT Rate which fixes Ribbon's worst problem which is Low Ultimate Uptime.
-- `support_kioku/Dolphin-Kioku-Support.png` | **🌊2.A Tale of Cherry Blossoms(Sakurako)** | CRIT Rate increase and CRIT DMG increase on battle skill use,usefull against 1 enemy or if your team does not provide CRIT DMG boosts to balance your stats distribution.
-- `support_kioku/Oriko-Kioku-Support.png` | **🌞 3. Oracle Ray** | Increases Weakness Elemental DMG% and DMG dealt% against 2+ Enemies.
-- `support_kioku/MamiSwim-Kioku-Support.png` | **🔫 4. Fiore Finale** | Provides Lowest DMG boost, but in return makes Homu tankier 🐢
-- `support_kioku/Momoko-Kioku-Support.png` | **🐦‍🔥 5. The Universe's Edge** | Increases Ult DMG% and ATK%. Usable if you don't have anything better
+- `support_kioku/Sumire-Kioku-Support.webp` | **💚 1.Floral Ironspike** | Provides 5 MP on CRIT Hit by Homu and CRIT Rate which fixes Ribbon's worst problem which is Low Ultimate Uptime.
+- `support_kioku/Dolphin-Kioku-Support.webp` | **🌊2.A Tale of Cherry Blossoms(Sakurako)** | CRIT Rate increase and CRIT DMG increase on battle skill use,usefull against 1 enemy or if your team does not provide CRIT DMG boosts to balance your stats distribution.
+- `support_kioku/Oriko-Kioku-Support.webp` | **🌞 3. Oracle Ray** | Increases Weakness Elemental DMG% and DMG dealt% against 2+ Enemies.
+- `support_kioku/MamiSwim-Kioku-Support.webp` | **🔫 4. Fiore Finale** | Provides Lowest DMG boost, but in return makes Homu tankier 🐢
+- `support_kioku/Momoko-Kioku-Support.webp` | **🐦‍🔥 5. The Universe's Edge** | Increases Ult DMG% and ATK%. Usable if you don't have anything better
 
 ===CENTER===
 
@@ -27,7 +27,7 @@ As a Dispel focused Attacker, provides value only when enemy has important offen
 
 ### 🔮 Performance Observation
 Extra action at A0, buff removal from enemies, decent base SPD. Near useless at A0, becomes usable at A4-A5, due to Proximity Scaling does not excel in AoE or ST situations, losing in direct competetion with other Void DPS❌.<br>Sigil Management can get rough when facing Minion Phases in Crisis or if Homura spams her Ult too much which removes Sigils,and if there is not enough Sigils on enemies her ult **DOES NOT ACTIVATE** extra action,making her clunky to use no matter the enemy count.😦<br> Not recommended for investment due to being severely outclassed by other options😭<br>
-<div class="meme-box"><img src="memes/homusad1.gif" alt="Homu LoL" loading="lazy"></div>
+<div class="meme-box"><img src="memes/homusad1.webp" alt="Homu LoL" loading="lazy"></div>
 
 ### 🌟 Crystal Setups
 Towering Offense++, Dominant Blow++, EX crystal. Normal Build for General uses.<br><br>Towering offense++, Mana Infusion++, EX\Dominant Blow++. Build for higher Ultimate Uptime if you own Sumire (Floral Ironspike) for Support Kioku or Carnival Cuddleboom.<br> Substats, Always 5 CRIT Rate%, 10 CRIT DMG%, 4 SPEED.
@@ -35,7 +35,7 @@ Towering Offense++, Dominant Blow++, EX crystal. Normal Build for General uses.<
 ===RIGHT===
 
 ### 🖼 Best Portraits
-- `portraits/atk-1.png` | **The Savior's Apostle**<br>**20% ATK boost** | Generalist option providing consistent DMG boost no matter the team composition. <br> Recommended for most scenarios.
-- `portraits/weak-1.png` | **Faith We'll Meet Again Someday**<br>**20% Weak Ele** | Usable option if your team provides too much ATK% but not enough Weakness Element% DMG bonus. ||And it looks the best thematically on her Increasing your Aura by 999💗||
-- `portraits/rate-1.png` | **Farewell to a Future Unseen**<br>**15% CRUT Rate** | Not reccommended for general use,only usable if enemies significantly lower your CRIT Rate.
-- `portraits/dmg-1.png` | **A Dream of a Little Mermaid** | Best DMG increase portrait if your team composition or support kioku chose allows to reach 85% CRIT Rate (A4+ Ribbon Homura or using CRIT Rate Buffer with A0 Ribbon Homura)
+- `portraits/atk-1.webp` | **The Savior's Apostle**<br>**20% ATK boost** | Generalist option providing consistent DMG boost no matter the team composition. <br> Recommended for most scenarios.
+- `portraits/weak-1.webp` | **Faith We'll Meet Again Someday**<br>**20% Weak Ele** | Usable option if your team provides too much ATK% but not enough Weakness Element% DMG bonus. ||And it looks the best thematically on her Increasing your Aura by 999💗||
+- `portraits/rate-1.webp` | **Farewell to a Future Unseen**<br>**15% CRUT Rate** | Not reccommended for general use,only usable if enemies significantly lower your CRIT Rate.
+- `portraits/dmg-1.webp` | **A Dream of a Little Mermaid** | Best DMG increase portrait if your team composition or support kioku chose allows to reach 85% CRIT Rate (A4+ Ribbon Homura or using CRIT Rate Buffer with A0 Ribbon Homura)

@@ -7,43 +7,43 @@ const preloadedPortraits = [
     {
         name: "The Savior's Apostle",
         tier: "S",
-        image: "portraits/atk-1.png",
+        image: "portraits/atk-1.webp",
         description: ""
     },
     {
         name: "A Dream of a Little Mermaid",
         tier: "S",
-        image: "portraits/dmg-1.png",
+        image: "portraits/dmg-1.webp",
         description: ""
     },
     {
         name: "For Hope That Lies Ahead",
         tier: "S",
-        image: "portraits/spd-1.png",
+        image: "portraits/spd-1.webp",
         description: ""
     },
     {
         name: "Proof of Friends Again",
         tier: "S",
-        image: "portraits/spd-2.png",
+        image: "portraits/spd-2.webp",
         description: ""
     },
     {
         name: "Orbit of SORA",
         tier: "S",
-        image: "portraits/spd-3.png",
+        image: "portraits/spd-3.webp",
         description: ""
     },
     {
         name: "WEAK",
         tier: "A",
-        image: "portraits/weak-1.png",
+        image: "portraits/weak-1.webp",
         description: ""
     },
     {
         name: "RATE",
         tier: "A",
-        image: "portraits/rate-1.png",
+        image: "portraits/rate-1.webp",
         description: ""
     }
 ];
@@ -110,7 +110,7 @@ function renderGlobalPortraitsTab() {
 
 // Magical Girls list: 'id' must match the filename inside your 'guides/' folder!
 const magicalGirlsDatabase = [
-    { id: "homura-ribbon", name: "Ribbon Homura", role: "Attacker", element: "Void", img: "support_kioku/Ribbon-Kioku-Support.png" },
+    { id: "homura-ribbon", name: "Ribbon Homura", role: "Attacker", element: "Void", img: "support_kioku/Ribbon-Kioku-Support.webp" },
     { id: "sumire-yoake", name: "Corbeau", role: "Debuffer", element: "Void", img: "https://placeholder.com" },
     { id: "sayaka-miki", name: "Sayaka Miki", role: "Defender", element: "Aqua", img: "https://placeholder.com" },
     { id: "mami-tomoe", name: "Mami Tomoe", role: "Buffer", element: "Forest", img: "https://placeholder.com" },
