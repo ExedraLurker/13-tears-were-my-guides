@@ -192,7 +192,7 @@ function updateDisplay() {
     });
 }
 
-const pageBackgrounds = Array.from({ length: 10 }, (_, index) => `randombg/random${index + 1}.png`);
+const pageBackgrounds = Array.from({ length: 10 }, (_, index) => `randombg/random${index + 1}.jpg`);
 const backgroundDatabaseName = 'exedra-guide-settings';
 const backgroundStoreName = 'preferences';
 const customBackgroundKey = 'custom-background';
